@@ -27,6 +27,7 @@ var vm = new Vue({
 })
 属性与方法
 每个 Vue 实例都会代理其 data 对象里所有的属性：
+<pre>
 var data = { a: 1 }
 var vm = new Vue({
   data: data
@@ -50,4 +51,4 @@ vm.$el === document.getElementById('example') // -> true
 vm.$watch('a', function (newVal, oldVal) {
   // 这个回调将在 `vm.a`  改变后调用
 })
-
+</pre>
