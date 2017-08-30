@@ -56,7 +56,7 @@ vm.$watch('a', function (newVal, oldVal) {
 ### 事件修饰符
 Vue.js 为 v-on 提供了事件修饰符来处理 DOM 事件细节，如：event.preventDefault() 或 event.stopPropagation()。
 Vue.js通过由点(.)表示的指令后缀来调用修饰符。
-<code>
+<pre>
 .stop
 .prevent
 .capture
@@ -77,7 +77,7 @@ Vue.js通过由点(.)表示的指令后缀来调用修饰符。
 
 <!-- click 事件至少触发一次，2.1.4版本新增 -->
 <a v-on:click.once="doThis"></a>
-</code>
+</pre>
 ### 按键修饰符
 Vue 允许为 v-on 在监听键盘事件时添加按键修饰符：
 <!-- 只有在 keyCode 是 13 时调用 vm.submit() -->
@@ -88,7 +88,7 @@ Vue 允许为 v-on 在监听键盘事件时添加按键修饰符：
 <!-- 缩写语法 -->
 <input @keyup.enter="submit">
 全部的按键别名：
-<code>
+<pre>
 .enter
 .tab
 .delete (捕获 "删除" 和 "退格" 键)
@@ -108,4 +108,4 @@ Vue 允许为 v-on 在监听键盘事件时添加按键修饰符：
 <!-- Ctrl + Click -->
 <div @click.ctrl="doSomething">Do something</div>
 
-</code>
+</pre>
